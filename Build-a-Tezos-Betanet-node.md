@@ -23,7 +23,9 @@ Create a user account for building and running tezos. The tezos is name is arbit
 If you are on Ubuntu 16, do this to be able to install bubblewrap and latest version of git. Everyone else, ignore this.
 
 `sudo add-apt-repository ppa:ansible/bubblewrap`
+
 `sudo add-apt-repository ppa:git-core/ppa`
+
 `sudo apt-get update`
 
 Install the system packages needed to start building tezos binaries. The actual build scripts will install more packages.
