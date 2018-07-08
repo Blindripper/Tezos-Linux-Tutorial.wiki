@@ -37,3 +37,21 @@ Install the system packages needed to start building tezos binaries. The actual 
 (If you're on a Mac, you can start here.)
 
 Install OPAM utility needed to build the OCaml code. Version 2.0.0~rc3 of opam is required. See https://opam.ocaml.org/blog/opam-2-0-0-rc3/ for alternative installation steps.
+
+# Opam installation method 1:
+
+If asked, just accept the default of installing to /usr/local/bin.
+
+`sh <(curl -sL https://raw.githubusercontent.com/ocaml/opam/master/shell/install.sh)`
+
+# Opam installation method 2:
+
+`wget https://github.com/ocaml/opam/releases/download/2.0.0-rc3/opam-2.0.0-rc3-x86_64-linux
+sudo mv opam-2.0.0-rc3-x86_64-linux /usr/local/bin/opam
+sudo chmod a+x /usr/local/bin/opam`
+
+Now that opam is installed, initialize it. When the following runs, allow it to update your .profile and, if asked, also allow to "add a hook to opam's init scripts". The init step will take quite a while to complete -- might be a good time to call your Mom, or someone else who deserves it.
+
+`opam init
+
+eval $(opam env)`
