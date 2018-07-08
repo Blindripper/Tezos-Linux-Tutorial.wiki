@@ -9,7 +9,9 @@ This procedure is thoroughly tested on Debian 9.4. It is reported to work on Ubu
 Login to new Debian 9 system and update its base packages.
 
 `ssh root@192.155.xxx.xxx`
+
 `apt-get update`
+
 `apt-get upgrade -y`
 
 Create a user account for building and running tezos. The tezos is name is arbitray; pick your favorite. Just don't build and run services as root.
