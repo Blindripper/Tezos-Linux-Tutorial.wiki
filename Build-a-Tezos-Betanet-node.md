@@ -17,7 +17,9 @@ Login to new Debian 9 system and update its base packages.
 Create a user account for building and running tezos. The tezos is name is arbitray; pick your favorite. Just don't build and run services as root.
 
 `adduser tezos`
+
 `adduser tezos sudo`
+
 `su - tezos`
 
 If you are on Ubuntu 16, do this to be able to install bubblewrap and latest version of git. Everyone else, ignore this.
